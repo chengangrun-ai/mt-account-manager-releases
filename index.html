@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trading Bot：把 MT4 / MT5 的一堆账号收进一个工作台</title>
+<meta name="description" content="Windows 桌面交易综合智能体：多账号管理、跟单、批量交易、策略回测、AI 交易搭子、对标 TradingView 的行情图表、账户体检。数据只存在你自己的电脑上。">
+<meta name="theme-color" content="#f4f2ee">
+<link rel="icon" type="image/png" href="./icon-64.png">
+<link rel="stylesheet" href="./site.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a class="nav__brand" href="#top">
+    <img src="./icon-64.png" alt="" width="26" height="26">
+    <span>Trading Bot</span>
+  </a>
+  <nav class="nav__links" id="nav-links">
+    <a href="#zones">功能</a>
+    <a href="#chart">行情</a>
+    <a href="#security">安全</a>
+    <a href="#start">上手</a>
+    <a href="#pricing">会员</a>
+    <a href="#faq">常见问题</a>
+  </nav>
+  <a class="nav__cta" href="#download" data-download>下载</a>
+  <button class="nav__toggle" id="nav-toggle" type="button" aria-label="展开菜单" aria-expanded="false">≡</button>
+</header>
+
+<main id="top">
+
+  <!-- ============ 首屏 ============ -->
+  <section class="hero">
+    <div class="hero__grid" aria-hidden="true"></div>
+    <div class="hero__glow" aria-hidden="true"></div>
+    <div class="hero__inner wrap">
+      <span class="tag" data-rise><b>Windows</b><span>桌面软件 · 数据只存在你自己的电脑上</span></span>
+      <h1 class="split" data-split>把 MT4 / MT5 的一堆账号，<em>收进一个工作台</em></h1>
+      <p class="hero__lead" data-rise style="--d:120ms">
+        账号管理、跟单、批量交易、策略回测、AI 交易搭子、对标 TradingView 的行情图表、账户体检，
+        都在这一个软件里。不上传你的账号，不外发你的数据。
+      </p>
+      <div class="hero__cta" data-rise style="--d:220ms">
+        <a class="btn btn--white btn--lg" href="#download" data-download>
+          免费下载
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a class="btn btn--ghost btn--lg" href="#zones">看看有什么功能</a>
+      </div>
+      <p class="hero__note" data-rise style="--d:300ms">Windows 10 / 11 · 解压即用 · 装完就能连 MT5</p>
+    </div>
+
+    <div class="stage" data-rise style="--d:360ms">
+      <div class="stage__shot">
+        <img id="stage-img" src="./shots/chart.png" alt="Trading Bot 的行情图表区：K 线、均线、布林带、成交量、MACD" width="1600" height="1000">
+      </div>
+      <div class="stage__tabs" id="stage-tabs" role="tablist">
+        <button type="button" class="on" data-shot="./shots/chart.png" data-alt="行情图表区">行情图表</button>
+        <button type="button" data-shot="./shots/board.png" data-alt="AI 看板">AI 看板</button>
+        <button type="button" data-shot="./shots/ai.png" data-alt="AI 对话">AI 对话</button>
+        <button type="button" data-shot="./shots/stats.png" data-alt="账户体检">账户体检</button>
+        <button type="button" data-shot="./shots/accounts.png" data-alt="账号管理">账号管理</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 七大区 ============ -->
+  <section class="section" id="zones">
+    <div class="section__head">
+      <span class="eyebrow" data-rise>功能</span>
+      <h2 class="split" data-split>七个大区，各管一摊</h2>
+      <p data-rise style="--d:120ms">导航是一条节点连线：点在哪个大区，下面就展开那个大区的入口。每个大区都只用真实数据，不编价格。</p>
+    </div>
+    <div class="cards">
+      <article class="card" data-rise>
+        <div class="card__demo" data-demo="market"></div>
+        <h3>观星台</h3><small>实时行情 · K 线 · AI 看板 · 宏观</small>
+        <p>45 个品种分 6 类（贵金属、能源、外汇、指数、股票、加密货币），每个品种都排了 2~4 个互相独立的免费源，一个挂了自动换下一个。</p>
+      </article>
+      <article class="card" data-rise style="--d:80ms">
+        <div class="card__demo" data-demo="chat"></div>
+        <h3>军师帐</h3><small>AI 对话 · 支撑阻力 · 联网搜</small>
+        <p>终端风格的 AI 交易搭子：先结论后数字，看多说「北上」、看空说「南下」，不确定就直说。支撑阻力给到具体价位和止损距离。</p>
+      </article>
+      <article class="card" data-rise style="--d:160ms">
+        <div class="card__demo" data-demo="vault"></div>
+        <h3>金库</h3><small>账号 · 跟单 · 批量交易 · 安全</small>
+        <p>多账号同屏、下单带硬性安全闸、跟单、批量平仓改手数。账户体检带净值曲线、每日统计和持仓明细，能导出 CSV。</p>
+      </article>
+      <article class="card" data-rise>
+        <div class="card__demo" data-demo="lab"></div>
+        <h3>炼丹炉</h3><small>回测 · 指标 · 策略 · 选股</small>
+        <p>本地跑策略回测，也能直接调本机 MT5 终端做原生回测和参数优化。指标库附带水墨系列源码，会员免费看。</p>
+      </article>
+      <article class="card" data-rise style="--d:80ms">
+        <div class="card__demo" data-demo="radar"></div>
+        <h3>火眼金睛</h3><small>财经日历 · 世界数据地图</small>
+        <p>财经数据到点弹窗提醒，世界地图上该国亮起，弧线飞向受影响的市场。免费源没给实际值的，只写「已公布」，不编数字。</p>
+      </article>
+      <article class="card" data-rise style="--d:160ms">
+        <div class="card__demo" data-demo="hub"></div>
+        <h3>机关枢</h3><small>MCP 接入 · 终端管理</small>
+        <p>看本机装了哪些 MT4 / MT5 终端、各占多少端口；行情源往返、本机接口往返都真测，测不到就显示「—」。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ 行情图表 ============ -->
+  <section class="section section--tight" id="chart">
+    <div class="section__head">
+      <span class="eyebrow" data-rise>行情</span>
+      <h2 class="split" data-split>对标 TradingView 的图表区</h2>
+      <p data-rise style="--d:120ms">单独一个「星图台」大区：K 线、画线、指标、指标编辑器全在里面，离线也能画。</p>
+    </div>
+    <div class="cards cards--2">
+      <article class="card" data-rise>
+        <div class="card__demo" data-demo="draw"></div>
+        <h3>26 种画线工具</h3><small>直线 · 形状 · 价格 · 斐波那契 · 测量</small>
+        <p>矩形、圆、三角、箭头、角度线、斐波那契回撤、江恩箱、平行通道、测量尺、价格区间、文字标签。画线可选 7 种颜色，能撤销、能清空。</p>
+      </article>
+      <article class="card" data-rise style="--d:80ms">
+        <div class="card__demo" data-demo="formula"></div>
+        <h3>41 个指标 + 指标编辑器</h3><small>自己写公式，加到图上</small>
+        <p>MA / BOLL / MACD / KDJ / RSI 这些都有，另外补了 ATR、超级趋势、VWAP、船体均线、肯特纳、唐奇安、ADX、随机指标、资金流量等 14 个。编辑器支持自己写公式。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ 集成 ============ -->
+  <section class="section section--tight" id="integrations">
+    <div class="section__head">
+      <span class="eyebrow" data-rise>接入</span>
+      <h2 class="split" data-split>能接的东西</h2>
+      <p data-rise style="--d:120ms">行情和大模型都走你自己的 Key，软件不代付、不抽成。</p>
+    </div>
+    <div class="integrations">
+      <div class="integrations__row" data-rise>
+        <span class="pill"><i>M4</i>MetaTrader 4</span>
+        <span class="pill"><i>M5</i>MetaTrader 5</span>
+        <span class="pill"><i>AI</i>DeepSeek</span>
+        <span class="pill"><i>AI</i>MiniMax</span>
+        <span class="pill"><i>AI</i>任何 OpenAI 兼容的大模型</span>
+      </div>
+      <div class="integrations__row" data-rise style="--d:80ms">
+        <span class="pill"><i>¥</i>支付宝网页收款</span>
+        <span class="pill"><i>¥</i>支付宝收款码对账</span>
+        <span class="pill"><i>↗</i>Yahoo 财经行情</span>
+        <span class="pill"><i>↗</i>腾讯财经行情</span>
+        <span class="pill"><i>↗</i>Forex Factory 日历</span>
+      </div>
+      <div class="integrations__row" data-rise style="--d:160ms">
+        <span class="pill"><i>↗</i>CFTC 持仓报告</span>
+        <span class="pill"><i>↗</i>BLS 宏观数据</span>
+        <span class="pill"><i>⌘</i>MCP 协议</span>
+        <span class="pill"><i>✈</i>Telegram 推送</span>
+        <span class="pill"><i>⌘</i>飞书 Webhook</span>
+      </div>
+      <a class="link-arrow" href="#start">
+        看看怎么连
+        <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12L12 4M12 4H6M12 4v6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- ============ 数据块 ============ -->
+  <section class="section section--tight">
+    <div class="wrap">
+      <div class="stat" data-rise>
+        <div class="stat__intro">
+          <h2>这些数字都是实测出来的</h2>
+          <p>不是宣传语。测试、自攻击、品种数、指标数都能在软件和代码里对上。</p>
+        </div>
+        <div class="stat__grid">
+          <div class="stat__item"><b data-count="435">0</b><span>项自动化测试，每次改动都全量跑一遍</span></div>
+          <div class="stat__item"><b data-count="170">0</b><span>项自攻击（越权、注入、路径穿越、并发丢单）全部挡住</span></div>
+          <div class="stat__item"><b data-count="45">0</b><span>个行情品种，分 6 类，每个都有多个备用源</span></div>
+          <div class="stat__item"><b data-count="41">0</b><span>个技术指标 + 26 种画线工具</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 安全 ============ -->
+  <section class="section" id="security">
+    <div class="section__head">
+      <span class="eyebrow" data-rise>安全</span>
+      <h2 class="split" data-split>只在这台电脑上跑</h2>
+      <p data-rise style="--d:120ms">下面每一条都是这个软件真实做到的事。</p>
+    </div>
+    <div class="cards">
+      <article class="card" data-rise>
+        <div class="card__demo" data-demo="lock"></div>
+        <h3>只绑 127.0.0.1</h3>
+        <p>程序只监听本机回环地址，外网扫不到它；所有接口都要带本机令牌，接口文档和调试页全关。</p>
+      </article>
+      <article class="card" data-rise style="--d:80ms">
+        <div class="card__demo" data-demo="shield"></div>
+        <h3>密钥不落明文</h3>
+        <p>AI Key、支付宝应用私钥在硬盘上都是 Windows DPAPI 加密的。安装包里不含任何密钥，打包时会自动体检。</p>
+      </article>
+      <article class="card" data-rise style="--d:160ms">
+        <div class="card__demo" data-demo="guard"></div>
+        <h3>下单有硬闸</h3>
+        <p>单笔手数、单日笔数、最大亏损、最大回撤都设上限，超了直接拦下。实盘操作还要二次确认。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ 上手 ============ -->
+  <section class="section section--tight" id="start">
+    <div class="section__head">
+      <span class="eyebrow" data-rise>上手</span>
+      <h2 class="split" data-split>三步就能用</h2>
+    </div>
+    <div class="steps wrap">
+      <div class="step" data-rise><b>1</b><h3>下载解压</h3><p>下载 Windows 安装包，解压到任意文件夹，双击 exe。不用安装、不用管理员权限。</p></div>
+      <div class="step" data-rise style="--d:80ms"><b>2</b><h3>注册登录</h3><p>第一次打开会让你登录：手机号、邮箱或 GitHub 都行。</p></div>
+      <div class="step" data-rise style="--d:160ms"><b>3</b><h3>连 MT5 账号</h3><p>在「金库 → 账号」里添加账号，授权后就能看余额、持仓、下单。不填 AI Key 也能用。</p></div>
+    </div>
+  </section>
+
+  <!-- ============ 定价 ============ -->
+  <section class="section" id="pricing">
+    <div class="section__head">
+      <span class="eyebrow" data-rise>会员</span>
+      <h2 class="split" data-split>五档会员</h2>
+      <p data-rise style="--d:120ms">积分是软件里的通用额度，AI 对话每次扣 3 分。基础功能所有档位永远免费。</p>
+    </div>
+    <div class="billing" data-rise>
+      <div class="billing__switch" id="billing-switch">
+        <button type="button" class="on" data-cycle="month">月付</button>
+        <button type="button" data-cycle="year">年付 <em>省 10%</em></button>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="plans">
+        <article class="plan" data-rise>
+          <div class="plan__top"><h3>free</h3></div>
+          <p>够试用：行情、图表、看板、基础 AI 对话。</p>
+          <div class="plan__price"><b>¥0</b><span>300 分<br>注册就送</span></div>
+          <a class="btn btn--ink" href="#download" data-download>免费下载</a>
+          <ul>
+            <li><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2.5 7.5l3 3 6-6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>45 个品种实时行情</li>
+            <li><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2.5 7.5l3 3 6-6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>星图台图表 + 画线 + 指标</li>
+            <li><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2.5 7.5l3 3 6-6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>多账号管理</li>
+          </ul>
+        </article>
+
+        <article class="plan" data-rise style="--d:60ms">
+          <div class="plan__top"><h3>plus</h3></div>
+          <p>指标库全开，日常够用。</p>
+          <div class="plan__price"><b data-price-month="29" data-price-year="313">¥29</b><span data-note-month="1000 分 / 月" data-note-year="1000 分 / 年">1000 分 / 月</span></div>
+          <a class="btn btn--ink" href="#download" data-download>开始用</a>
+          <ul>
+            <li><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2.5 7.5l3 3 6-6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>指标库全部源码</li>
+            <li><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2.5 7.5l3 3 6-6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>1000 积分</li>
+            <li><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2.5 7.5l3 3 6-6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>策略回测</li>
+          </ul>
+        </article>
+
+        <article class="plan plan--hot" data-rise style="--d:120ms">
+          <div class="plan__top"><h3>pro</h3><span class="plan__flag"><i></i>最常用</span></div>
+          <p>多账号 + AI 重度使用。</p>
+          <div class="plan__price"><b data-price-month="69" data-price-year="745">¥69</b><span data-note-month="2000 分 / 月" data-note-year="2000 分 / 年">2000 分 / 月</span></div>
+          <a class="btn btn--white" href="#download" data-download>开始用</a>
+          <ul>
+            <li><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2.5 7.5l3 3 6-6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>2000 积分</li>
+            <li><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2.5 7.5l3 3 6-6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>AI 联网搜索</li>
+            <li><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2.5 7.5l3 3 6-6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>行情解说视频</li>
+            <li><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2.5 7.5l3 3 6-6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>跟单与批量交易</li>
+          </ul>
+        </article>
+
+        <article class="plan" data-rise style="--d:180ms">
+          <div class="plan__top"><h3>max</h3></div>
+          <p>多账号重度使用，量大管够。</p>
+          <div class="plan__price"><b data-price-month="169" data-price-year="1825">¥169</b><span data-note-month="6000 分 / 月" data-note-year="6000 分 / 年">6000 分 / 月</span></div>
+          <a class="btn btn--ink" href="#download" data-download>开始用</a>
+          <ul>
+            <li><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2.5 7.5l3 3 6-6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>6000 积分</li>
+            <li><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2.5 7.5l3 3 6-6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>原生回测与参数优化</li>
+            <li><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2.5 7.5l3 3 6-6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>优先支持</li>
+          </ul>
+        </article>
+
+        <article class="plan" data-rise style="--d:240ms">
+          <div class="plan__top"><h3>ultra</h3></div>
+          <p>团队或工作室级别。</p>
+          <div class="plan__price"><b data-price-month="559" data-price-year="6037">¥559</b><span data-note-month="20000 分 / 月" data-note-year="20000 分 / 年">20000 分 / 月</span></div>
+          <a class="btn btn--ink" href="#download" data-download>开始用</a>
+          <ul>
+            <li><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2.5 7.5l3 3 6-6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>20000 积分</li>
+            <li><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2.5 7.5l3 3 6-6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>全部功能无限制</li>
+            <li><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2.5 7.5l3 3 6-6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>专属技术支持</li>
+          </ul>
+        </article>
+      </div>
+      <p class="note">另有充值包：¥40 买 1000 分，分 30 天到账。价格以软件内「钱庄」为准。</p>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="section section--tight" id="faq">
+    <div class="section__head">
+      <span class="eyebrow" data-rise>常见问题</span>
+      <h2 class="split" data-split>你可能想问的</h2>
+    </div>
+    <div class="faq wrap--narrow" data-rise>
+      <details><summary>我的账号密码会被上传吗？</summary><p>不会。账号信息只存在本机的 data 文件夹里，程序只绑 127.0.0.1，不往外发。装完软件后你可以断网试一遍，行情以外的功能照样能用。</p></details>
+      <details><summary>AI 是必须的吗？</summary><p>不是。不填 AI Key 也能用行情、图表、账号、回测、账户体检；AI 对话会退回本地规则分析，关键数字照样算得出来。</p></details>
+      <details><summary>支持 MT4 吗？</summary><p>支持。终端管理里能同时看到本机的 MT4 和 MT5，账号可以按 MT4 / MT5 分开管理。</p></details>
+      <details><summary>行情数据从哪来，会不会编价格？</summary><p>来自 Yahoo 财经、腾讯财经等免费源，每个品种排了 2~4 个互相独立的源，一个挂了自动换下一个。源里没有的数据（比如财经日历的实际值）就写「已公布」，绝不编数字。</p></details>
+      <details><summary>换电脑怎么办？</summary><p>把 exe 旁边的 data 文件夹整个拷过去就行；软件里也能导出备份 zip，每天还会自动留一份。</p></details>
+      <details><summary>软件会自己更新吗？</summary><p>会。软件右上角有「检查更新」，有新版本点一下就下载换文件重启，你的 data 文件夹不会被碰。</p></details>
+      <details><summary>能保证赚钱吗？</summary><p>不能，也不承诺。这个软件是工具：帮你管账号、看行情、跑回测。盈亏由你的策略和市场决定。</p></details>
+    </div>
+  </section>
+
+  <!-- ============ 下载 ============ -->
+  <section class="section section--tight" id="download">
+    <div class="section__head">
+      <span class="eyebrow" data-rise>下载</span>
+      <h2 class="split" data-split>现在就能装</h2>
+      <p data-rise style="--d:120ms">Windows 10 / 11，64 位。解压到任意文件夹，双击 exe 就能开。</p>
+    </div>
+    <div class="hero__cta" data-rise style="--d:200ms">
+      <a class="btn btn--ink btn--lg" id="download-link" href="#" data-download>
+        下载最新版
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+    <p class="note" id="download-note">正在读取最新版本…</p>
+  </section>
+
+  <!-- ============ 风险提示 ============ -->
+  <section class="section section--tight" id="risk">
+    <div class="section__head">
+      <span class="eyebrow" data-rise>风险提示</span>
+      <h2 class="split" data-split>交易有风险</h2>
+    </div>
+    <p class="risk" data-rise>
+      外汇、贵金属、原油、指数、股票和加密货币交易都带杠杆，可能让你亏掉全部本金，甚至更多。
+      回测结果不代表未来收益，历史数据不代表未来行情。本软件只提供工具，不提供投资建议，
+      也不承诺任何收益。使用前请确认你了解这些产品的风险，并只用你能承受损失的资金。
+    </p>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__inner">
+      <div class="foot__brand">
+        <img src="./icon-256.png" alt="" width="40" height="40">
+        <div><b>Trading Bot</b><span>交易综合智能体</span></div>
+      </div>
+      <div class="foot__links">
+        <div class="foot__col">
+          <h4>产品</h4>
+          <a href="#zones">七大区</a>
+          <a href="#chart">行情图表</a>
+          <a href="#security">安全</a>
+          <a href="#pricing">会员</a>
+        </div>
+        <div class="foot__col">
+          <h4>开始</h4>
+          <a href="#download" data-download>下载</a>
+          <a href="#start">三步上手</a>
+          <a href="#integrations">能接什么</a>
+          <a href="#faq">常见问题</a>
+        </div>
+        <div class="foot__col">
+          <h4>说明</h4>
+          <a href="#risk">风险提示</a>
+          <a href="#security">隐私与数据</a>
+        </div>
+      </div>
+    </div>
+    <p class="foot__bottom">© 2026 Trading Bot · 数据只存在你自己的电脑上</p>
+  </div>
+</footer>
+
+<div class="fabs">
+  <button class="fab" id="fab-top" type="button" aria-label="回到顶部" hidden>
+    <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 13V3M4 7l4-4 4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+</div>
+
+<script>
+  // 公开的发布仓库：官网的下载按钮直接读它的最新 Release
+  window.__releaseRepo = 'chengangrun-ai/mt-account-manager-releases';
+</script>
+<script src="./site.js"></script>
+</body>
+</html>
